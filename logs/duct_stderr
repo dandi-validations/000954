@@ -1,0 +1,72 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:39:47,535 [    INFO] Validating 40 files
+2026-12-16 02:39:59,369 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:59,417 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:59,608 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:59,836 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:39:59,874 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:00,058 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:00,278 [    INFO] [1/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T111455.nwb: 2 issues
+2026-12-16 02:40:00,278 [    INFO] [2/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250120T115044.nwb: 1 issue
+2026-12-16 02:40:00,428 [    INFO] [3/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250119T113543.nwb: 1 issue
+2026-12-16 02:40:00,433 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:00,467 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:40:00,674 [    INFO] [4/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250119T114045.nwb: 1 issue
+2026-12-16 02:40:00,703 [    INFO] [5/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250113T120811.nwb: 2 issues
+2026-12-16 02:40:00,823 [    INFO] [6/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250113T121303.nwb: 1 issue
+2026-12-16 02:40:01,243 [    INFO] [7/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250101T112404.nwb: 2 issues
+2026-12-16 02:40:01,286 [    INFO] [8/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250115T111328.nwb: 1 issue
+2026-12-16 02:40:02,565 [    INFO] [9/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250115T110633.nwb: 2 issues
+2026-12-16 02:40:02,867 [    INFO] [10/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250101T111740.nwb: 2 issues
+2026-12-16 02:40:02,895 [    INFO] [11/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T111022.nwb: 2 issues
+2026-12-16 02:40:03,197 [    INFO] [12/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250120T115537.nwb: 1 issue
+2026-12-16 02:40:03,399 [    INFO] [13/40] sub-HumanPitt-held-in-minival/sub-HumanPitt-held-in-minival_ses-19250108T110520.nwb: 2 issues
+2026-12-16 02:40:03,522 [    INFO] [14/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250127T120826.nwb: 1 issue
+2026-12-16 02:40:04,112 [    INFO] [15/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250127T120333.nwb: 2 issues
+2026-12-16 02:40:04,222 [    INFO] [16/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250202T113958.nwb: 2 issues
+2026-12-16 02:40:05,377 [    INFO] [17/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250129T112555.nwb: 2 issues
+2026-12-16 02:40:05,516 [    INFO] [18/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250126T113454.nwb: 2 issues
+2026-12-16 02:40:05,787 [    INFO] [19/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250126T114029.nwb: 1 issue
+2026-12-16 02:40:05,819 [    INFO] [20/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250206T112219.nwb: 1 issue
+2026-12-16 02:40:06,166 [    INFO] [21/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250202T114452.nwb: 2 issues
+2026-12-16 02:40:06,259 [    INFO] [22/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250209T111826.nwb: 1 issue
+2026-12-16 02:40:06,832 [    INFO] [23/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250206T112712.nwb: 2 issues
+2026-12-16 02:40:07,107 [    INFO] [24/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250203T114018.nwb: 2 issues
+2026-12-16 02:40:08,069 [    INFO] [25/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250209T112327.nwb: 1 issue
+2026-12-16 02:40:08,268 [    INFO] [26/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250129T113059.nwb: 2 issues
+2026-12-16 02:40:08,406 [    INFO] [27/40] sub-HumanPitt-held-out-calib/sub-HumanPitt-held-out-calib_ses-19250203T113515.nwb: 1 issue
+2026-12-16 02:40:09,078 [    INFO] [28/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T110520.nwb: 2 issues
+2026-12-16 02:40:09,091 [    INFO] [29/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250120T115044.nwb: 1 issue
+2026-12-16 02:40:09,139 [    INFO] [30/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250101T112404.nwb: 2 issues
+2026-12-16 02:40:09,695 [    INFO] [31/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250115T110633.nwb: 2 issues
+2026-12-16 02:40:10,135 [    INFO] [32/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250119T114045.nwb: 1 issue
+2026-12-16 02:40:10,988 [    INFO] [33/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T111455.nwb: 2 issues
+2026-12-16 02:40:11,084 [    INFO] [34/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250113T120811.nwb: 2 issues
+2026-12-16 02:40:11,308 [    INFO] [35/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250120T115537.nwb: 1 issue
+2026-12-16 02:40:11,894 [    INFO] [36/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250101T111740.nwb: 2 issues
+2026-12-16 02:40:11,900 [    INFO] [37/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250119T113543.nwb: 1 issue
+2026-12-16 02:40:12,122 [    INFO] [38/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250113T121303.nwb: 1 issue
+2026-12-16 02:40:12,302 [    INFO] [39/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250115T111328.nwb: 1 issue
+2026-12-16 02:40:12,654 [    INFO] [40/40] sub-HumanPitt-held-in-calib/sub-HumanPitt-held-in-calib_ses-19250108T111022.nwb: 2 issues
+2026-12-16 02:40:13,913 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 102
+By severity:
+  WARNING: 62
+  INFO: 40
+By validator:
+  nwbinspector: 62
+  dandi: 40
+By standard:
+  N/A: 62
+  DANDI-LAYOUT: 40
+2026-12-16 02:40:13,914 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.39.45Z-4076.log
+2026-12-16 02:40:14,750 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.40.14Z-14448.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
